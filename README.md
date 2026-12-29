@@ -7,3 +7,5 @@ Writes and explains Dockerfiles and Docker Compose files, and debugs common cont
 Use the `/docker-helper` command followed by the details the skill needs, or say "Write a Dockerfile for" or "Dockerise this app".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
